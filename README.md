@@ -14,8 +14,8 @@
 
 <h3 align="left">Statistics:</h3>
 
-![](https://github.com/[USERNAME]/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/unixlover4000/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
 
-![](https://github.com/[USERNAME]/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/unixlover4000/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 
