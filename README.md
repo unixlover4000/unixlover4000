@@ -9,17 +9,10 @@ Software engineering student and developer
 ![](https://streak-stats.demolab.com/?user=unixlover4000&theme=dark&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=unixlover4000&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=unixlover4000&theme=shadow_blue&no-frame=false&no-bg=true&margin-w=4)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-</p>
-
-<h3 align="left">Statistics:</h3>
 
 ![](https://github.com/unixlover4000/github-stats/blob/generated/overview.svg#gh-dark-mode-only) ![](https://github.com/unixlover4000/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
