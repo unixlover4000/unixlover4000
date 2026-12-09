@@ -7,7 +7,6 @@ Software engineering student and developer
 # 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=unixlover4000&theme=dark&hide_border=true)<br/>
 
-
 ![](https://github.com/unixlover4000/github-stats/blob/generated/overview.svg#gh-dark-mode-only) ![](https://github.com/unixlover4000/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
 
 
