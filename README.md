@@ -1,5 +1,5 @@
 ## 🐧 About Me:
-Software engineering student with a passion for building software and solving problems. I've been using Linux since 2023 and now daily drive Arch with Hyprland. I work across Java, Python, C, C++ and web technologies, and I enjoy collaborating with teams that care about quality.
+Software engineering student with a passion for building software and solving problems. I've been using Linux since 2023 and now daily drive Arch with Hyprland. I work across Java, Python and C, and I enjoy collaborating with teams that care about quality.
 
 ## 💻 Tech Stack:
 ### Main Languages
